@@ -7,11 +7,11 @@ Paste this into **Advanced details -> User data**:
 
 \`\`\`bash
 #!/bin/bash
-curl -sSL https://githubusercontent.com<YOUR_USERNAME>/ec2-ssh-autostop/main/install.sh | bash
+curl -sSL https://githubusercontent.com<YOUR_USERNAME>/aws-ec2-ssh-autostop/main/install.sh | bash
 \`\`\`
 
 ### Custom Timeout (e.g., 15 minutes)
 \`\`\`bash
 #!/bin/bash
-curl -sSL https://githubusercontent.com<YOUR_USERNAME>/ec2-ssh-autostop/main/install.sh | bash -s -- 15
+curl -sSL https://githubusercontent.com<YOUR_USERNAME>/aws-ec2-ssh-autostop/main/install.sh | bash -s -- 15
 \`\`\`
